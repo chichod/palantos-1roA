@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extinción de Especies: Una Crisis Global</title>
+    <style>
+        /* --- ESTILOS CSS --- */
+        :root {
+            --color-principal: #2c3e50;
+            --color-secundario: #e74c3c;
+            --color-fondo: #f4f6f7;
+            --color-texto: #333;
+            --color-tarjeta: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+        }
+
+        /* Encabezado */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Barra de Navegación */
+        nav {
+            background-color: var(--color-principal);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--color-secundario);
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Secciones */
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            color: var(--color-principal);
+            border-bottom: 3px solid var(--color-secundario);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        /* Grid de Causas */
+        .grid-causas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .tarjeta-causa {
+            background-color: var(--color-tarjeta);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border-left: 5px solid var(--color-secundario);
+        }
+
+        .tarjeta-causa h3 {
+            margin-bottom: 10px;
+            color: var(--color-principal);
+        }
+
+        /* Sección de Especies en Peligro (Flexbox + Imagen) */
+        .especie-flex {
+            display: flex;
+            background-color: var(--color-tarjeta);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .especie-img {
+            width: 40%;
+            background-size: cover;
+            background-position: center;
+            min-height: 250px;
+        }
+
+        .especie-contenido {
+            padding: 30px;
+            width: 60%;
+        }
+
+        /* Alerta e Información de Enlaces */
+        .alerta {
+            background-color: #ebf5fb;
+            border-left: 5px solid #3498db;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+
+        .alerta a {
+            color: #2980b9;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .alerta a:hover {
+            text-decoration: underline;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: var(--color-principal);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        /* Responsividad para pantallas pequeñas */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            .especie-flex { flex-direction: column; }
+            .especie-img { width: 100%; min-height: 200px; }
+            .especie-contenido { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Frágiles Gigantes</h1>
+        <p>La pérdida de biodiversidad es silenciosa, pero sus consecuencias serán ensordecedoras.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#introduccion">Inicio</a></li>
+            <li><a href="#causas">Causas</a></li>
+            <li><a href="#amenazados">Especies en Peligro</a></li>
+            <li><a href="#ayudar">¿Cómo Ayudar?</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section id="introduccion">
+            <h2>La Crisis de la Extinción</h2>
+            <p>La Tierra se encuentra actualmente en medio de su <strong>sexta extinción masiva</strong>. A diferencia de las anteriores, causadas por asteroides o erupciones volcánicas, la crisis actual está impulsada casi en su totalidad por la actividad humana. Miles de especies de animales, plantas y hongos están desapareciendo a un ritmo hasta 1,000 veces mayor que el ritmo natural.</p>
+        </section>
+
+        <section id="causas">
+            <h2>Principales Causas</h2>
+            <div class="grid-causas">
+                <div class="tarjeta-causa">
+                    <h3>Pérdida de Hábitat</h3>
+                    <p>La deforestación para agricultura, ganadería y urbanización destruye los hogares naturales de millones de especies de forma irreversible.</p>
+                </div>
+                <div class="tarjeta-causa">
+                    <h3>Caza y Tráfico Ilegal</h3>
+                    <p>El comercio de marfil, pieles, mascotas exóticas y medicina tradicional empuja a animales icónicos al borde de la desaparición.</p>
+                </div>
+                <div class="tarjeta-causa">
+                    <h3>Cambio Climático</h3>
+                    <p>El aumento global de las temperaturas y la alteración de los patrones de lluvia modifican los ecosistemas más rápido de lo que las especies pueden adaptarse.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="amenazados">
+            <h2>Especies en Peligro Crítico</h2>
+            
+            <div class="especie-flex">
+                <div class="especie-img" style="background-image: url('https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="especie-contenido">
+                    <h3>El Oso Panda Gigante</h3>
+                    <p style="margin: 10px 0;">Aunque los esfuerzos de conservación han ayudado a sacarlo de la categoría de "Peligro Crítico", el Oso Panda sigue estando en estado "Vulnerable". Su principal amenaza sigue siendo la fragmentación de sus bosques de bambú nativos y la pérdida de corredores ecológicos.</p>
+                </div>
+            </div>
+
+            <div class="especie-flex">
+                <div class="especie-img" style="background-image: url('https://images.unsplash.com/photo-1507608158173-1dcec3730fe7?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="especie-contenido">
+                    <h3>La Tortuga Marina</h3>
+                    <p style="margin: 10px 0;">Casi todas las especies de tortugas marinas están clasificadas como amenazadas. Se enfrentan a la contaminación por plásticos en los océanos, el saqueo de sus nidos en las playas de desove y la captura accidental en redes de pesca industrial.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ayudar">
+            <h2>¿Cómo podemos marcar la diferencia?</h2>
+            <p>La conservación no es tarea exclusiva de científicos y gobiernos. Tus elecciones diarias pueden salvar vidas silvestres:</p>
+            <ul style="margin: 20px 0 20px 40px;">
+                <li>Reduce tu consumo de plásticos de un solo uso.</li>
+                <li>No compres productos derivados de animales salvajes (coral, marfil, caparazones, etc.).</li>
+                <li>Apoya a organizaciones locales e internacionales de conservación de buena reputación.</li>
+                <li>Consume productos locales y sostenibles que no fomenten la deforestación.</li>
+            </ul>
+
+            <div class="alerta">
+                <p><strong>¿Quieres saber más?</strong> Puedes consultar la Lista Roja oficial de especies amenazadas directamente en la web de la <a href="https://www.iucnredlist.org/es" target="_blank" rel="noopener noreferrer">Unión Internacional para la Conservación de la Naturaleza (UICN)</a>.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Sitio web educativo sobre conservación animal</p>
+    </footer>
+
+</body>
+</html>
